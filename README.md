@@ -77,7 +77,7 @@ My work spans **machine learning, deep learning, computer vision, and applied AI
 
 ### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,sql" alt="Python, C++, JavaScript and SQL" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,sql" alt="Python, C, C++, Java, JavaScript, R, Linux and SQL" />
 </p>
 
 ### AI, machine learning & data
